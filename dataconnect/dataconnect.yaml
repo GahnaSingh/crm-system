@@ -1,0 +1,12 @@
+specVersion: "v1"
+serviceId: "aspire-crm"
+location: "us-central1"
+schema:
+  source: "./schema"
+  datasource:
+    postgresql:
+      database: "fdcdb"
+      cloudSql:
+        instanceId: "aspire-crm-fdc"
+      # schemaValidation: "COMPATIBLE"
+connectorDirs: ["./example"]
